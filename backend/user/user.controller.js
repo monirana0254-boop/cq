@@ -341,9 +341,9 @@ if (!brevoApiKey) {
   console.warn("BREVO_API_KEY is not set. OTP emails will fail until it is configured.");
 }
 
-if (brevoApiKey.startsWith("xsmtpsib-")) {
-  console.warn("BREVO_API_KEY appears to be an SMTP key (xsmtpsib-...). For Brevo SDK/API calls, use an API key starting with xkeysib-.");
-}
+// if (brevoApiKey.startsWith("xsmtpsib-")) {
+//   console.warn("BREVO_API_KEY appears to be an SMTP key (xsmtpsib-...). For Brevo SDK/API calls, use an API key starting with xkeysib-.");
+// }
 
 const brevoClient = new BrevoClient({
   apiKey: brevoApiKey,
